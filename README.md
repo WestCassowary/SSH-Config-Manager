@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[sshconn.nexustool.fun](https://sshconn.nexustool.fun/)** |
-| **Full URL** | `https://sshconn.nexustool.fun/` |
+| **Direct link** | **[sshconn.moltora.com](https://sshconn.moltora.com/)** |
+| **Full URL** | `https://sshconn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[sshconn.nexustool.fun](https://sshconn.nexustool.fun/)** in your browser
+1. Open **[sshconn.moltora.com](https://sshconn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
